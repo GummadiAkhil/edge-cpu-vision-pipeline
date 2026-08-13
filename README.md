@@ -171,8 +171,8 @@ EDGE_vision_pipeline/
 Clone the repository:
 
 ```bash
-git clone https://github.com/<username>/<repository>.git
-cd <repository>
+git clone https://github.com/GummadiAkhil/edge-cpu-vision-pipeline.git
+cd edge-cpu-vision-pipeline
 
 sudo apt update
 

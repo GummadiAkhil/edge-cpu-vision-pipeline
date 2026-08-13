@@ -202,8 +202,7 @@ Expected files:
 
 ```text
 models/
-├── model.ncnn.param
-└── model.ncnn.bin
+└── # Place YOLOv8n NCNN model files here
 ```
 
 ## Configuration

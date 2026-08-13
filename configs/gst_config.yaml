@@ -1,0 +1,9 @@
+camera_resolution:
+- 1280
+- 720
+camera_fps: 30
+camera_device_node: "/dev/video0"
+
+udp_port: 5600
+ip_address: "127.0.0.1" # change ip_address to target ip_address
+bitrate: 2000
